@@ -2,6 +2,10 @@
 
 An interactive transfer-credit review concept for registrars and faculty. The opening film, course comparison, brand assets, and all site pages are included in `dist/`. The workbench uses fictional records. Decisions and inquiry drafts are stored in the visitor’s browser. Sign-in is a concept screen.
 
+## Brand assets
+
+[Download the complete brand kit](https://github.com/PrajaktaAdlytica/syllabusbridge/raw/refs/heads/main/SyllabusBridge-brand-assets.zip) or browse the [logos](dist/assets/brand/logos/), [standalone icons](dist/assets/brand/icons/), and [favicons](dist/assets/brand/favicons/).
+
 ## Run locally
 
 From the repository root, run `python3 -m http.server 8000 --directory dist` and open http://localhost:8000/.
