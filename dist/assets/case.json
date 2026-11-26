@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "label": "DEMO · SIMULATED DATA",
+  "fictional": true,
+  "case_id": "CE-017",
+  "record_version": 2,
+  "institutions": {
+    "sending": "Alder Quay College",
+    "receiving": "Rillmere University"
+  },
+  "submitted_course": {
+    "code": "STAT 120",
+    "title": "Introductory Statistics",
+    "version": "AQ25",
+    "term": "Fall 2025",
+    "award": {
+      "value": 4,
+      "unit": "quarter credits"
+    }
+  },
+  "sources": [
+    {
+      "source_id": "AQ24",
+      "date": "2024-08-12",
+      "edition": "Fall 2024",
+      "document": "STAT 120",
+      "anchor": "p. 2 §3",
+      "passage": "Weekly supervised computing labs total 12 hours. Students submit a lab notebook."
+    },
+    {
+      "source_id": "AQ25",
+      "date": "2025-08-11",
+      "edition": "Fall 2025",
+      "document": "STAT 120",
+      "anchor": "p. 2 §3",
+      "passage": "Independent data exercises replace the supervised computing lab. No supervised laboratory hours are scheduled."
+    },
+    {
+      "source_id": "AQ25",
+      "date": "2025-08-11",
+      "edition": "Fall 2025",
+      "document": "STAT 120",
+      "anchor": "p. 1 §§1–2",
+      "passage": "Entry requires college algebra. Across 36 teaching hours, students summarize distributions, construct confidence intervals and test hypotheses."
+    },
+    {
+      "source_id": "RU-LAB",
+      "date": "2024-07-10",
+      "edition": "Effective Fall 2024",
+      "document": "STA 210",
+      "anchor": "p. 1 §2",
+      "passage": "A supervised computing laboratory of at least 12 hours is required."
+    },
+    {
+      "source_id": "RU-CORE",
+      "date": "2025-07-08",
+      "edition": "Effective Fall 2025",
+      "document": "STA 205",
+      "anchor": "p. 1 §1",
+      "passage": "College algebra, 36 teaching hours, descriptive statistics and statistical inference are required. Independent data exercises are accepted."
+    },
+    {
+      "source_id": "RU-CONV",
+      "date": "2025-07-08",
+      "edition": "Effective Fall 2025",
+      "document": "Local conversion policy",
+      "anchor": "§4",
+      "passage": "Multiply quarter credits by two thirds. Fractions below the receiving award require registrar review."
+    }
+  ],
+  "historical_precedent": {
+    "decision_id": "D-024",
+    "source_version": "AQ24",
+    "term": "Fall 2024",
+    "date": "2024-12-16",
+    "receiving_course": "STA 210",
+    "status": "previously approved",
+    "reviewer": "Rillmere statistics faculty",
+    "rationale": "The dated syllabus describes 12 hours of supervised computing labs.",
+    "evidence": [
+      "AQ24 p. 2 §3",
+      "RU-LAB p. 1 §2"
+    ]
+  },
+  "findings": [
+    {
+      "receiving_course": "STA 210",
+      "title": "Applied Statistics with Lab",
+      "receiving_award": {
+        "value": 3,
+        "unit": "semester credits"
+      },
+      "proposed_finding": "The revised syllabus explicitly removes the required supervised lab.",
+      "source_refs": [
+        "AQ24 p. 2 §3",
+        "AQ25 p. 2 §3",
+        "RU-LAB p. 1 §2"
+      ],
+      "evidence_state": "explicit change",
+      "assigned_reviewer": "statistics faculty reviewer",
+      "local_decision": {
+        "action": "retire",
+        "scope": "STAT 120 AQ25 → STA 210, Fall 2025 only",
+        "recorded_on": "2026-02-10",
+        "rationale": "Independent exercises replace the supervised practical work required by RU-LAB.",
+        "review_status": "faculty reviewed",
+        "posting_status": "demo only"
+      }
+    },
+    {
+      "receiving_course": "STA 205",
+      "title": "Statistical Reasoning",
+      "receiving_award": {
+        "value": 3,
+        "unit": "semester credits"
+      },
+      "proposed_finding": "Topics, prerequisite and teaching hours appear supported. Consider the alternative after credit-unit review.",
+      "source_refs": [
+        "AQ25 p. 1 §§1–2",
+        "AQ25 p. 2 §3",
+        "RU-CORE p. 1 §1",
+        "RU-CONV §4"
+      ],
+      "evidence_state": "partial support",
+      "assigned_reviewer": "registrar",
+      "converted_semester_credits": {
+        "numerator": 8,
+        "denominator": 3
+      },
+      "open_gap": "Converted award is below the three-semester-credit receiving award.",
+      "local_decision": null,
+      "review_status": "awaiting registrar"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-02-09",
+      "role": "transfer-credit evaluator",
+      "action": "routed the AQ25 lab change to faculty"
+    },
+    {
+      "date": "2026-02-10",
+      "role": "statistics faculty reviewer",
+      "action": "retired the Fall 2025 STA 210 mapping locally"
+    }
+  ],
+  "case_status": "open",
+  "assigned_reviewer": "registrar",
+  "next_action": "Review the credit-unit shortfall before making a decision about STA 205.",
+  "export": {
+    "status": "exported",
+    "date": "2026-02-10",
+    "label": "DEMO · SIMULATED DATA",
+    "source": "fictional local reviewer action"
+  }
+}

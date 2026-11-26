@@ -1,0 +1,13 @@
+# SyllabusBridge
+
+An interactive transfer-credit review concept for registrars and faculty. The opening film, course comparison, brand assets, and all site pages are included in `dist/`. The workbench uses fictional records. Decisions and inquiry drafts are stored in the visitor’s browser. Sign-in is a concept screen.
+
+## Run locally
+
+From the repository root, run `python3 -m http.server 8000 --directory dist` and open http://localhost:8000/.
+
+## Edit and publish
+
+Edit the Python templates and run `python3 build.py` to regenerate HTML. Styles, scripts, fonts, and media live in `dist/`. Commit the generated pages alongside template changes.
+
+In Vercel, choose **Add New → Project**, import **PrajaktaAdlytica/syllabusbridge**, and deploy the **main** branch from the repository root. The included vercel.json selects the static output directory **dist** and skips install and build commands. No environment variables are required. After deployment, test the homepage and a direct visit to `/demo/cases/CE-017/`.
