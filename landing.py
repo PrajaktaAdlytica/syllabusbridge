@@ -12,9 +12,9 @@ HERO = '''
  </div></div>
  <div class="front-foot wrap"><a href="#changed-course"><span class="scroll-line" aria-hidden="true"></span>Follow the course change</a><span>STAT 120 <em>/</em> Fall 2024–2025</span></div>
 </section>'''
-FILM = '''<dialog id="cinema" aria-label="The Collegiate Span, SyllabusBridge opening film">
+FILM = '''<dialog id="cinema" aria-label="SyllabusBridge opening film">
  <div class="film-stage"><video muted playsinline preload="none" aria-label="A campus bridge, two editions of a syllabus, and the lab requirement that changed."></video></div>
- <div class="cinema-cap"><span>The Collegiate Span</span><span>Opening film</span></div>
+ <div class="cinema-cap"><span>SyllabusBridge</span><span>Transfer credit review</span></div>
  <div class="filmcontrols"><button type="button" id="pausefilm">Pause</button><button type="button" id="skipfilm" autofocus>Skip intro</button></div>
  <div class="film-track" aria-hidden="true"><i></i></div>
 </dialog>'''
