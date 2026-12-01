@@ -1,0 +1,22 @@
+name: Publish Hostinger static branch
+on:
+  push:
+    branches: [main]
+    paths: ['dist/**', '.github/workflows/hostinger.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hostinger-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Publish compiled website
+        run: |
+          release=$(git subtree split --prefix=dist HEAD)
+          git push origin "$release:refs/heads/hostinger"

@@ -15,3 +15,7 @@ From the repository root, run `python3 -m http.server 8000 --directory dist` and
 Edit the Python templates and run `python3 build.py` to regenerate HTML. Styles, scripts, fonts, and media live in `dist/`. Commit the generated pages alongside template changes.
 
 In Vercel, choose **Add New → Project**, import **PrajaktaAdlytica/syllabusbridge**, and deploy the **main** branch from the repository root. The included vercel.json selects the static output directory **dist** and skips install and build commands. No environment variables are required. After deployment, test the homepage and a direct visit to `/demo/cases/CE-017/`.
+
+## Hostinger production
+
+The production domain is syllabusbridge.com. Hostinger follows the `hostinger` branch, whose root contains the published files. The GitHub workflow updates this branch when `dist/` changes on `main`. Commit generated HTML with its source. To verify the release, compare the tree of the Hostinger branch with the `dist` tree on main.
