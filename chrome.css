@@ -109,3 +109,4 @@ html{scroll-padding-top:calc(var(--nav-height) + 15px)}
 .brand .brand-lockup{display:block;height:auto;width:clamp(160px,16vw,201px)}
 .publisher .brand-lockup{width:clamp(218px,27vw,336px)}
 @media(max-width:380px){.nav .brand-lockup{width:151px}}
+.funding-note{font:500 13px/1.45 var(--ui);margin:12px 0 16px;letter-spacing:0}.funding-note a{display:inline-flex;align-items:baseline;gap:5px 12px;flex-wrap:wrap;border-block:1px solid currentColor;padding:7px 0;color:inherit}.funding-note time{font:12px/1.45 var(--mono)}.funding-note a:hover span,.funding-note a:focus-visible span{text-decoration:underline}.publisher address{font:normal 14px/1.6 var(--ui);color:#d9dfd3;margin-top:14px}
