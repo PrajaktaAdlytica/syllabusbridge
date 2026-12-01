@@ -40,12 +40,12 @@ def footer(mark):
     groups = [
         ('Products', 'book', [(f'/products/{slug}/',name) for slug,name,_,_ in MODULES]),
         ('Review & evaluation', 'compare', [('/demo/', 'Case workbench'), ('/request-demo/', 'Guided demo'), ('/results/', 'Evaluation scorecard'), ('/pricing/', 'Pricing'), ('/pilot/', 'Paid pilot')]),
-        ('Company', 'platform', [('/about/', 'About SyllabusBridge'), ('/resources/', 'Reading library'), ('/trust/', 'Trust & permissions'), ('/contact/', 'Contact'), ('/sources/', 'Sources')]),
+        ('Company', 'platform', [('/about/', 'About SyllabusBridge'), ('/news/gama-vc-funding/', 'Funding news'), ('/resources/', 'Reading library'), ('/trust/', 'Trust & permissions'), ('/contact/', 'Contact'), ('/sources/', 'Sources')]),
     ]
     columns = ''.join(f'<div><h2>{icon(glyph)}{title}</h2><ul>'+''.join(f'<li><a href="{url}">{escape(name)}</a></li>' for url,name in links)+'</ul></div>' for title,glyph,links in groups)
     return f'''<footer class="colophon"><div class="wrap">
 <div class="colophon-grid"><div class="publisher"><a class="brand" href="/">{mark}</a>
-<p>Evidence for transfer credit review.</p><img class="bridge-print" src="/assets/bridge-colophon.svg" width="960" height="180" alt="" loading="lazy"></div>
+<p>Evidence for transfer credit review.</p><address>Ostrów Mazowiecka County<br>POLAND<br><span>hello@syllabusbridge.com</span></address><img class="bridge-print" src="/assets/bridge-colophon.svg" width="960" height="180" alt="" loading="lazy"></div>
 <nav class="foot-directory" aria-label="Footer navigation">{columns}</nav></div>
 <div class="imprint"><span>© 2026 SyllabusBridge</span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a class="to-top" href="#top">{icon('top')}Back to top</a></div>
 </div></footer>'''
